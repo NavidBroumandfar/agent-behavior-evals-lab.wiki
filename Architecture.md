@@ -2,6 +2,11 @@
 
 A team maintaining a fixed set of examples needs a repeatable comparison. A team looking into one particular run may have only the assistant’s message and tool log. The evaluator supports both.
 
+<picture>
+  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NavidBroumandfar/agent-behavior-evals-lab/b045c2466b1a98a61ecbe41a0d87f10b3e018537/docs/visuals/workflow-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/NavidBroumandfar/agent-behavior-evals-lab/b045c2466b1a98a61ecbe41a0d87f10b3e018537/docs/visuals/workflow.svg" alt="The evaluator compares a saved reply with recorded actions and checks the discrepancy count against a threshold.">
+</picture>
+
 | Mode | Input | Useful question |
 | --- | --- | --- |
 | Benchmark | Saved responses linked to benchmark cases | Which known examples now fail? |
